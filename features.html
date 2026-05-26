@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="icon" type="image/png" href="src/img/Salmand_favicon.png" />
+    <title>Salmand App</title>
+  </head>
+  <body class="bg-primary text-white tracking-wider">
+    <header class="sticky top-0 z-50">
+      <nav
+        class="container container_style p-6 flex justify-between items-center"
+      >
+        <div class="py-5 font-bold text-3xl text-secondary">
+          <a href="index.html"> <span class="text-white">Somaya</span>Tech </a>
+        </div>
+        <div>
+          <ul class="hidden lg:flex items-center space-x-6">
+            <li>
+              <a
+                href="index.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a href="features.html" class="text-secondary">Features</a>
+            </li>
+
+            <li>
+              <a
+                href="pricing.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Pricing</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Contact</a
+              >
+            </li>
+
+            <li>
+              <button class="btn">free trial</button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Mobile screen -->
+        <div id="humburger" class="lg:hidden cursor-pointer z-50">
+          <i id="burgerIcon" class="fa-solid fa-bars"></i>
+        </div>
+
+        <div id="menu" class="hidden bg-primary-dark h-screen absolute inset-0">
+          <ul class="h-full grid place-items-center py-20">
+            <li>
+              <a
+                href="index.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a href="features.html" class="text-secondary">Features</a>
+            </li>
+
+            <li>
+              <a
+                href="pricing.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Pricing</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Contact</a
+              >
+            </li>
+
+            <li>
+              <button class="btn">free trial</button>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Intro section -->
+      <section class="relative">
+        <div class="blob1"></div>
+
+        <div class="blob2"></div>
+        <div class="container container_style md:pt-0 md:pb-20 py-20 px-6">
+          <div class="flex flex-col items-center z-20 md:flex-row">
+            <div class="text-center mb-12 md:text-left md:w-1/2 md:pr-10">
+              <h1 class="title mb-8 md:mt-18">
+                Smart Features for Better Elderly Care
+              </h1>
+              <p class="leading-relaxed">
+                Salmand is designed to make daily life easier, safer, and more
+                enjoyable for elders. The app helps users remember important
+                tasks like taking medicine and attending doctor appointments. It
+                also includes fun brain games, useful health articles, and
+                worship features to support both mental and emotional
+                well-being. With a simple and friendly design, Salmand allows
+                elders to use the app comfortably without confusion. Our goal is
+                to help seniors stay healthy, active, connected, and happy every
+                day.
+              </p>
+            </div>
+
+            <div class="md:w-1/2 md:mb-4">
+              <img src="src/img/features.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features section -->
+      <section class="bg-primary-light">
+        <div class="container container_style px-6 py-20">
+          <div class="text-center m-auto mb-20 md:w-1/2">
+            <h4 class="font-bold text-secondary mb-4">Our Features</h4>
+            <h1 class="title">Easy to Take Care of Your Elders by Our App</h1>
+          </div>
+
+          <div
+            class="grid lg:grid-cols-3 md:grid-cols-2 gap-12 lg:gap-8 px-4 sm:px-6 lg:px-8"
+          >
+            <!-- Card 1 -->
+            <div
+              class="border-2 border-solid border-secondary text-center py-20 px-5 rounded-2xl cursor-pointer hover:bg-primary-dark ease-in duration-200"
+            >
+              <div class="bg-secondary inline-block rounded-2xl py-5 px-6">
+                <i class="fa-solid fa-alarm-clock text-4xl"></i>
+              </div>
+              <h3 class="text-xl font-bold py-4">Smart Medication Reminders</h3>
+              <p class="leading-relaxed">
+                The app helps elders remember to take their medicine on time. It
+                sends friendly reminders for medicines, doctor appointments, and
+                daily important tasks so they can stay healthy and organized.
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="bg-primary-dark border-2 border-solid border-secondary text-center py-20 px-5 rounded-2xl cursor-pointer hover:bg-primary-dark ease-in duration-200"
+            >
+              <div class="bg-secondary inline-block rounded-2xl py-5 px-6">
+                <i class="fa-solid fa-dice text-4xl"></i>
+              </div>
+              <h3 class="text-xl font-bold py-4">Fun & Brain Training Games</h3>
+              <p class="leading-relaxed">
+                Salmand includes simple and enjoyable games designed for elders.
+                These games help improve memory, focus, and mental activity
+                while also giving users entertainment and relaxation.
+              </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+              class="border-2 border-solid border-secondary text-center py-20 px-5 rounded-2xl cursor-pointer hover:bg-primary-dark ease-in duration-200"
+            >
+              <div class="bg-secondary inline-block rounded-2xl py-5 px-6">
+                <i class="fa-solid fa-mosque text-4xl"></i>
+              </div>
+              <h3 class="text-xl font-bold py-4">Worship & Helpful Guidance</h3>
+              <p class="leading-relaxed">
+                The app provides worship features such as prayer reminders,
+                religious content, and calming spiritual guidance. It also
+                offers useful health and lifestyle articles to support a better
+                and happier daily life.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonial section -->
+      <section>
+        <div class="container container_style pt-20 pb-10 px-6">
+          <div class="text-center m-auto mb-20 md:w-1/2">
+            <h4 class="font-bold text-secondary mb-4">User Review</h4>
+            <h1 class="title">What Clients Say About Our App After Use It</h1>
+          </div>
+
+          <!-- review container -->
+          <div class="mt-8">
+            <div class="flex itmes-center justify-center flex-wrap">
+              <img
+                src="src/img/user1.jpg"
+                alt=""
+                class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic active-pic"
+                onclick="showReview()"
+              />
+              <img
+                src="src/img/user2.jpg"
+                alt=""
+                class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic"
+                onclick="showReview()"
+              />
+              <img
+                src="src/img/user3.jpg"
+                alt=""
+                class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic"
+                onclick="showReview()"
+              />
+              <img
+                src="src/img/user4.jpg"
+                alt=""
+                class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic"
+                onclick="showReview()"
+              />
+              <img
+                src="src/img/user5.jpg"
+                alt=""
+                class="h-20 w-20 rounded-full p-1 m-3 cursor-pointer user-pic"
+                onclick="showReview()"
+              />
+            </div>
+
+            <div
+              class="grid place-items-center text-center m-auto md:w-4/5 min-h-[40vh]"
+            >
+              <!-- user 1 -->
+              <div class="user-text active-text">
+                <p class="md:text-2xl mb-6">
+                  "This should be used to tell a story and include any
+                  testimonials you might have about your product or service for
+                  your clients!"
+                </p>
+                <h4 class="font-bold text-secondary mb-1">Sara Ahmadi</h4>
+                <p>IOS developer</p>
+              </div>
+              <!-- user 2 -->
+              <div class="user-text">
+                <p class="md:text-2xl mb-6">
+                  "This should be used to tell a story and include any
+                  testimonials you might have about your product or service for
+                  your clients!"
+                </p>
+                <h4 class="font-bold text-secondary mb-1">Anna Smith</h4>
+                <p>Android developer</p>
+              </div>
+              <!-- user 3 -->
+              <div class="user-text">
+                <p class="md:text-2xl mb-6">
+                  "This should be used to tell a story and include any
+                  testimonials you might have about your product or service for
+                  your clients!"
+                </p>
+                <h4 class="font-bold text-secondary mb-1">Johm Becam</h4>
+                <p>Angular developer</p>
+              </div>
+              <!-- user 4 -->
+              <div class="user-text">
+                <p class="md:text-2xl mb-6">
+                  "This should be used to tell a story and include any
+                  testimonials you might have about your product or service for
+                  your clients!"
+                </p>
+                <h4 class="font-bold text-secondary mb-1">Nina Nayeb</h4>
+                <p>IOS developer</p>
+              </div>
+              <!-- user 5 -->
+              <div class="user-text">
+                <p class="md:text-2xl mb-6">
+                  "This should be used to tell a story and include any
+                  testimonials you might have about your product or service for
+                  your clients!"
+                </p>
+                <h4 class="font-bold text-secondary mb-1">Alex Pitt</h4>
+                <p>Flutter developer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer section -->
+      <section>
+        <div class="bg-primary-dark relative">
+          <div class="container container_style px-6 py-10">
+            <div class="grid gap-10 md:grid-cols-3 pb-10">
+              <!-- Footer - Col 1 -->
+              <div class="space-y-6">
+                <h4 class="font-bold text-lg">About App</h4>
+                <p class="leading-relaxed">
+                  Salmand is a caring app designed to help elders live a
+                  healthier, happier, and more comfortable life. We provide
+                  smart reminders, fun activities, useful articles, and worship
+                  features to support seniors every day.
+                </p>
+
+                <div class="flex gap-5 items-center">
+                  <p>Follow Us</p>
+                  <i
+                    class="fa-brands fa-facebook-f cursor-pointer hover:text-secondary"
+                  ></i>
+                  <i
+                    class="fa-brands fa-twitter cursor-pointer hover:text-secondary"
+                  ></i>
+                  <i
+                    class="fa-brands fa-youtube cursor-pointer hover:text-secondary"
+                  ></i>
+                  <i
+                    class="fa-brands fa-instagram cursor-pointer hover:text-secondary"
+                  ></i>
+                </div>
+              </div>
+              <!-- Footer - Col 2 -->
+              <div class="flex justify-between md:justify-around">
+                <div class="space-y-6">
+                  <h4 class="font-bold text-lg">Quick Links</h4>
+
+                  <ul class="space-y-3">
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Home</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Features</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Testimonial</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Pricing</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Blog</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">contact</a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="space-y-6">
+                  <h4 class="font-bold text-lg">Help</h4>
+
+                  <ul class="space-y-3">
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">About Us</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Partners</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Career</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Reviews</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Terms & Conditions</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Help</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <!-- Footer - Col 3 -->
+              <div class="space-y-6">
+                <h4 class="font-bold text-lg">Newsletter</h4>
+                <p class="leading-relaxed">
+                  Subscribe With Email And Loads Of News Will Be Sent To You
+                </p>
+
+                <div class="flex items-center">
+                  <input
+                    type="text"
+                    class="w-3/4 text-gray bg-white p-2 lg:p-3 rounded-l-md focus:outline-none"
+                    placeholder="Enter Your Email"
+                  />
+
+                  <button
+                    type="submit"
+                    class="bg-secondary px-4 py-2 lg:px-5 lg:py-3 rounded-r-md hover:opacity-90"
+                  >
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex justify-center pt-10 border-t border-gray">
+              <p>2026 &copy; SomayaTech All Rights Reserved.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="src/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" type="image/png" href="src/img/Salmand_favicon.png" />
+    <title>Salmand App</title>
+  </head>
+  <body class="bg-primary text-white tracking-wider">
+    <header class="sticky top-0 z-50">
+      <nav
+        class="container container_style p-6 flex justify-between items-center"
+      >
+        <div class="py-5 font-bold text-3xl text-secondary">
+          <a href="index.html"> <span class="text-white">Somaya</span>Tech </a>
+        </div>
+        <div>
+          <ul class="hidden lg:flex items-center space-x-6">
+            <li>
+              <a
+                href="index.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="features.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Features</a
+              >
+            </li>
+
+            <li>
+              <a href="pricing.html" class="text-secondary">Pricing</a>
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Contact</a
+              >
+            </li>
+
+            <li>
+              <button class="btn">free trial</button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Mobile screen -->
+        <div id="humburger" class="lg:hidden cursor-pointer z-50">
+          <i id="burgerIcon" class="fa-solid fa-bars"></i>
+        </div>
+
+        <div id="menu" class="hidden bg-primary-dark h-screen absolute inset-0">
+          <ul class="h-full grid place-items-center py-20">
+            <li>
+              <a
+                href="index.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="features.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Features</a
+              >
+            </li>
+
+            <li>
+              <a href="pricing.html" class="text-secondary">Pricing</a>
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="hover:text-secondary ease-in duration-200"
+                >Contact</a
+              >
+            </li>
+
+            <li>
+              <button class="btn">free trial</button>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Intro section -->
+      <section class="relative">
+        <div class="blob1"></div>
+
+        <div class="blob2"></div>
+        <div class="container container_style md:pt-0 md:pb-0 pt-10 pb-20 px-6">
+          <div class="flex flex-col items-center z-20 md:flex-row">
+            <div class="text-center mb-8 md:text-left md:w-1/2 md:pr-10">
+              <h1 class="title mb-4">Flexible Plans for Every Need</h1>
+              <p class="leading-relaxed">
+                Choose the perfect plan for you and your loved ones. Salmand
+                offers simple and affordable pricing plans designed to support
+                elders with smart reminders, fun activities, worship features,
+                and daily care tools. Whether you need basic support or a
+                complete care experience, Salmand has a plan for everyone. Our
+                plans are created to provide comfort, safety, and better daily
+                living for seniors. With an easy-to-use system and helpful
+                features, Salmand makes elderly care simpler and more enjoyable
+                every day.
+              </p>
+            </div>
+
+            <div class="md:w-1/2">
+              <img src="src/img/pricing.png" alt="" class="md:w-xl md:mb-14" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing section -->
+      <section class="bg-primary-light">
+        <div class="container container_style py-20 px-6">
+          <div class="text-center m-auto mb-20 md:w-1/2">
+            <h4 class="font-bold text-secondary mb-4">Pricing</h4>
+            <h1 class="title">Get In Reasonagle Price</h1>
+
+            <!-- Rounded switch button -->
+            <div class="mt-5 flex items-center justify-center gap-4">
+              <p>Bill Monthly</p>
+              <label
+                class="cursor-pointer relative inline-block w-20 h-8 rounded-full"
+              >
+                <input
+                  type="checkbox"
+                  id="toggleBtn"
+                  class="peer opacity-0 w-0 h-0"
+                />
+                <span
+                  class="absolute top-0 left-0 right-0 bottom-0 bg-primary-light border border-solid border-color-gray rounded-full duration-300 before:content-[''] before:absolute before:w-6 before:h-6 before:bottom-1 before:left-1 before:rounded-full before:bg-white before:duration-300 peer-checked:before:translate-x-12 peer-checked:bg-secondary"
+                ></span>
+              </label>
+              <p>Bill Anually</p>
+            </div>
+          </div>
+
+          <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            <!-- Card 1 -->
+            <div class="card relative h-auto w-auto">
+              <!-- fron side -->
+              <div
+                id="card_1_front"
+                class="front px-7 py-11 rounded-2xl border-2 border-solid border-secondary h-full w-full"
+              >
+                <div class="relative">
+                  <p
+                    class="text-6xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0"
+                  >
+                    20
+                    <span class="text-sm font-normal tracking-widest"
+                      >/per month</span
+                    >
+                  </p>
+                </div>
+
+                <div class="py-10">
+                  <h3 class="text-xl font-bold pb-3">Basic</h3>
+                  <p class="leading-relaxed">For simple daily support</p>
+                </div>
+
+                <ul class="space-y-4 pb-10">
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Medicine reminders</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Daily task alerts</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Brain games</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Worship features</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Family support access</span>
+                  </li>
+                </ul>
+
+                <button class="card_btn">Get Started</button>
+              </div>
+
+              <!-- back side -->
+              <div
+                id="card_1_back"
+                class="back rotate-y-180 px-7 py-11 rounded-2xl border-2 border-solid border-secondary h-full w-full absolute top-0 left-0"
+              >
+                <div class="relative">
+                  <p
+                    class="text-6xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0"
+                  >
+                    120
+                    <span class="text-sm font-normal tracking-widest"
+                      >/per month</span
+                    >
+                  </p>
+                </div>
+
+                <div class="py-10">
+                  <h3 class="text-xl font-bold pb-3">Basic</h3>
+                  <p class="leading-relaxed">For simple daily support</p>
+                </div>
+
+                <ul class="space-y-4 pb-10">
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Medicine reminders</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Daily task alerts</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Brain games</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Worship features</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Family support access</span>
+                  </li>
+                </ul>
+
+                <button class="card_btn">Get Started</button>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card relative h-auto w-auto">
+              <!-- fron side -->
+              <div
+                id="card_2_front"
+                class="front px-7 py-11 rounded-2xl border-2 border-solid border-secondary h-full w-full"
+              >
+                <div class="relative">
+                  <p
+                    class="text-6xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0"
+                  >
+                    50
+                    <span class="text-sm font-normal tracking-widest"
+                      >/per month</span
+                    >
+                  </p>
+                </div>
+
+                <div class="py-10">
+                  <h3 class="text-xl font-bold pb-3">Standard</h3>
+                  <p class="leading-relaxed">For better care and activities</p>
+                </div>
+
+                <ul class="space-y-4 pb-10">
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Medicine reminders</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Daily task alerts</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Brain games</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Worship features</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Family support access</span>
+                  </li>
+                </ul>
+
+                <button class="card_btn">Get Started</button>
+              </div>
+
+              <!-- back side -->
+              <div
+                id="card_2_back"
+                class="back rotate-y-180 px-7 py-11 rounded-2xl border-2 border-solid border-secondary h-full w-full absolute top-0 left-0"
+              >
+                <div class="relative">
+                  <p
+                    class="text-6xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0"
+                  >
+                    150
+                    <span class="text-sm font-normal tracking-widest"
+                      >/per month</span
+                    >
+                  </p>
+                </div>
+
+                <div class="py-10">
+                  <h3 class="text-xl font-bold pb-3">Standard</h3>
+                  <p class="leading-relaxed">For better care and activities</p>
+                </div>
+
+                <ul class="space-y-4 pb-10">
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Medicine reminders</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Daily task alerts</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Brain games</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Worship features</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-gray"></i>
+                    <span class="pl-4">Family support access</span>
+                  </li>
+                </ul>
+
+                <button class="card_btn">Get Started</button>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card relative h-auto w-auto">
+              <!-- fron side -->
+              <div
+                id="card_3_front"
+                class="front px-7 py-11 rounded-2xl border-2 border-solid border-secondary h-full w-full"
+              >
+                <div class="relative">
+                  <p
+                    class="text-6xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0"
+                  >
+                    100
+                    <span class="text-sm font-normal tracking-widest"
+                      >/per month</span
+                    >
+                  </p>
+                </div>
+
+                <div class="py-10">
+                  <h3 class="text-xl font-bold pb-3">Premium</h3>
+                  <p class="leading-relaxed">Complete care experience</p>
+                </div>
+
+                <ul class="space-y-4 pb-10">
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Medicine reminders</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Daily task alerts</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Brain games</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Worship features</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Family support access</span>
+                  </li>
+                </ul>
+
+                <button class="card_btn">Get Started</button>
+              </div>
+
+              <!-- back side -->
+              <div
+                id="card_3_back"
+                class="back rotate-y-180 px-7 py-11 rounded-2xl border-2 border-solid border-secondary h-full w-full absolute top-0 left-0"
+              >
+                <div class="relative">
+                  <p
+                    class="text-6xl pl-2 font-bold before:content-['$'] before:absolute before:text-sm before:top-0 before:left-0"
+                  >
+                    350
+                    <span class="text-sm font-normal tracking-widest"
+                      >/per month</span
+                    >
+                  </p>
+                </div>
+
+                <div class="py-10">
+                  <h3 class="text-xl font-bold pb-3">Premium</h3>
+                  <p class="leading-relaxed">Complete care experience</p>
+                </div>
+
+                <ul class="space-y-4 pb-10">
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Medicine reminders</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Daily task alerts</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Brain games</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Worship features</span>
+                  </li>
+
+                  <li>
+                    <i class="fa-solid fa-bookmark text-secondary"></i>
+                    <span class="pl-4">Family support access</span>
+                  </li>
+                </ul>
+
+                <button class="card_btn">Get Started</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer section -->
+      <section>
+        <div class="bg-primary-dark relative">
+          <div class="container container_style py-10 px-6">
+            <div class="grid gap-10 md:grid-cols-3 pb-10">
+              <!-- Footer - Col 1 -->
+              <div class="space-y-6">
+                <h4 class="font-bold text-lg">About App</h4>
+                <p class="leading-relaxed">
+                  Salmand is a caring app designed to help elders live a
+                  healthier, happier, and more comfortable life. We provide
+                  smart reminders, fun activities, useful articles, and worship
+                  features to support seniors every day.
+                </p>
+
+                <div class="flex gap-5 items-center">
+                  <p>Follow Us</p>
+                  <i
+                    class="fa-brands fa-facebook-f cursor-pointer hover:text-secondary"
+                  ></i>
+                  <i
+                    class="fa-brands fa-twitter cursor-pointer hover:text-secondary"
+                  ></i>
+                  <i
+                    class="fa-brands fa-youtube cursor-pointer hover:text-secondary"
+                  ></i>
+                  <i
+                    class="fa-brands fa-instagram cursor-pointer hover:text-secondary"
+                  ></i>
+                </div>
+              </div>
+              <!-- Footer - Col 2 -->
+              <div class="flex justify-between md:justify-around">
+                <div class="space-y-6">
+                  <h4 class="font-bold text-lg">Quick Links</h4>
+
+                  <ul class="space-y-3">
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Home</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Features</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Testimonial</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Pricing</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Blog</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">contact</a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="space-y-6">
+                  <h4 class="font-bold text-lg">Help</h4>
+
+                  <ul class="space-y-3">
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">About Us</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Partners</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Career</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Reviews</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Terms & Conditions</a>
+                    </li>
+
+                    <li
+                      class="underline hover:no-underline hover:text-secondary"
+                    >
+                      <a href="#">Help</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <!-- Footer - Col 3 -->
+              <div class="space-y-6">
+                <h4 class="font-bold text-lg">Newsletter</h4>
+                <p class="leading-relaxed">
+                  Subscribe With Email And Loads Of News Will Be Sent To You
+                </p>
+
+                <div class="flex items-center">
+                  <input
+                    type="text"
+                    class="w-3/4 text-gray bg-white p-2 lg:p-3 rounded-l-md focus:outline-none"
+                    placeholder="Enter Your Email"
+                  />
+
+                  <button
+                    type="submit"
+                    class="bg-secondary px-4 py-2 lg:px-5 lg:py-3 rounded-r-md hover:opacity-90"
+                  >
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex justify-center pt-10 border-t border-gray">
+              <p>2026 &copy; SomayaTech All Rights Reserved.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="src/script.js"></script>
+  </body>
+</html>
